@@ -190,3 +190,30 @@ GitHub: https://github.com/Rollo26
 ## License
 
 This project is licensed under the MIT License.
+## 🐳 Docker
+
+### Build the Docker image
+
+```bash
+docker build -t flask-devops-pipeline .
+```
+
+### Run the Docker container
+
+```bash
+docker run -d -p 5000:5000 flask-devops-pipeline
+```
+
+### Access the application
+
+Open your browser and visit:
+
+```
+http://localhost:5000
+```
+
+## Docker Image Information
+
+- **Image Name:** `flask-devops-pipeline`
+- **Base Image:** Python 3.11 Slim
+- **Exposed Port:** 5000
