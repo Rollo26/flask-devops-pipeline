@@ -181,7 +181,7 @@ docker run -p 5000:5000 flask-devops-pipeline
 
 **Roland Kutukesidi**
 
-Software Engineering Student | DevOps Enthusiast | Cloud Computing Learner
+Software Engineering Student | DevOps Enthusiast | Automation Learner
 
 GitHub: https://github.com/Rollo26
 
